@@ -1,0 +1,31 @@
+# Python
+venv/
+_pycache_/
+*.pyc
+
+# Flask instance folder
+instance/
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Node modules (in case)
+node_modules/
+
+# Build files
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
