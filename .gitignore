@@ -1,31 +1,31 @@
-# Python
+# ===== Python / Flask =====
 venv/
 _pycache_/
 *.pyc
-
-# Flask instance folder
 instance/
 *.db
 *.sqlite3
 
-# Environment variables
+# ===== Environment =====
 .env
 .env.*
-/backend/ .env
-# Node modules (in case)
-/node_modules
+backend/.env
 
-# Build files
-build/
-dist/
+# ===== Node / React =====
+**/node_modules/
+**/build/
+**/dist/
 
-# OS
+# ===== Logs =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS =====
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# IDE / Editor
+# ===== IDE =====
 .vscode/
 .idea/
