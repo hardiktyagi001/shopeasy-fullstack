@@ -1,0 +1,45 @@
+.product-ad-section {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.product-ad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 20px;
+}
+
+.ad-card {
+  width: 100%;
+  height: 230px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.ad-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ad-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-ad-grid {
+    grid-template-columns: 0 3fr; 
+  }
+
+}
+
+@media (max-width: 500px) {
+  .product-ad-grid {
+    grid-template-columns: 1fr; /* stacked */
+  }
+}
