@@ -13,7 +13,7 @@ instance/
 .env.*
 /backend/ .env
 # Node modules (in case)
-node_modules/
+/node_modules
 
 # Build files
 build/
